@@ -108,7 +108,7 @@ Aiko Development is my personal development ecosystem focused on creating Discor
 <div align="center">
 
 <a href="https://furkibu.xyz/">
-  <img src="https://img.shields.io/badge/Website-AikoBot.co-09D672?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Website-https://furkibu.xyz/-09D672?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://top.gg/bot/798621154680111116">
   <img src="https://img.shields.io/badge/Support%20Aiko-Top.gg-00C2C2?style=for-the-badge&logo=discord&logoColor=white" />
